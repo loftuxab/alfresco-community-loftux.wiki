@@ -23,4 +23,6 @@ _Note that Share is in a separate git repo!_
 
 The file here to use is share/target/share.war.
 
+If you are a developer and want to test with the Alfresco SDK, use LX91 (or the version number used in your build) as the Alfresco version. You will also have to disable enforce-sdk-rules by adding `-P\!enforce-sdk-rules` to your run script.  
+
 - See more at: https://loftux.se/en/blog/give-lxcommunity-ecm-a-try
